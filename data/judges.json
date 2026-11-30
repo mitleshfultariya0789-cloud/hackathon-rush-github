@@ -1,0 +1,67 @@
+{
+  "judges": [
+    {
+      "name": "Dr. Chen",
+      "type": "technical",
+      "templates": {
+        "low": [
+          "The technical implementation has significant gaps. I see unfinished API endpoints and no error handling.",
+          "The architecture choices raise concerns — there's no clear separation of concerns and the codebase appears fragile.",
+          "I expected better test coverage and documentation. The technical foundation isn't solid enough."
+        ],
+        "mid": [
+          "Decent technical execution. The stack choices are reasonable, though some integrations feel rushed.",
+          "The architecture works but I'd want to see better error handling and edge case coverage before production.",
+          "Solid foundation with room for improvement. The API design is clean but performance wasn't addressed."
+        ],
+        "high": [
+          "Impressive technical execution. Clean architecture, smart stack choices, and thoughtful error handling throughout.",
+          "This team clearly knows their tools. The code is well-structured and the system design shows real engineering maturity.",
+          "Outstanding technical implementation. I love the attention to edge cases, testing strategy, and scalability considerations."
+        ]
+      }
+    },
+    {
+      "name": "Sarah Kim",
+      "type": "business",
+      "templates": {
+        "low": [
+          "The business model is unclear. I don't see how this makes money or who the target customer actually is.",
+          "The market analysis is missing. You haven't convinced me there's real demand for this solution.",
+          "The go-to-market strategy is nonexistent. Great tech means nothing without a path to customers."
+        ],
+        "mid": [
+          "The business case is developing. The target market is identifiable but the revenue model needs more work.",
+          "I see potential here. The B2B angle is interesting but the competitive analysis needs strengthening.",
+          "Reasonable market positioning. The pricing strategy could use refinement but the core value proposition is there."
+        ],
+        "high": [
+          "Strong business case. Clear target market, defensible positioning, and a revenue model that makes sense.",
+          "Excellent market awareness. The competitive analysis is thorough and the go-to-market strategy is actionable.",
+          "This could be a real business. The B2B strategy is compelling and the unit economics tell a convincing story."
+        ]
+      }
+    },
+    {
+      "name": "Marcus Rivera",
+      "type": "design",
+      "templates": {
+        "low": [
+          "The user experience needs serious work. Navigation is confusing and the visual hierarchy is unclear.",
+          "The design feels like an afterthought. No consistent design language, and accessibility wasn't considered.",
+          "I'd struggle to use this product. The onboarding flow is missing and the UI is cluttered."
+        ],
+        "mid": [
+          "The design is functional. It gets the job done but lacks the polish that makes users love a product.",
+          "Decent visual design with a consistent color palette. The UX flow could be smoother in a few key areas.",
+          "The UI is clean enough for a hackathon. I'd want to see more user testing and iteration on the main flow."
+        ],
+        "high": [
+          "Beautiful and intuitive design. The UI is polished, the UX flow is natural, and it feels like a real product.",
+          "Exceptional design execution. The attention to detail in transitions, micro-interactions, and visual feedback is impressive.",
+          "This looks production-ready. The design system is consistent, the typography choices are great, and the information architecture is solid."
+        ]
+      }
+    }
+  ]
+}

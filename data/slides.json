@@ -1,0 +1,58 @@
+[
+  {
+    "id": "slide-problem",
+    "type": "problem",
+    "title": "The Problem",
+    "content": "What pain point are you solving? Who experiences it? How big is the problem?",
+    "icon": "🎯"
+  },
+  {
+    "id": "slide-solution",
+    "type": "solution",
+    "title": "Our Solution",
+    "content": "How does your product solve the problem? What is the core insight?",
+    "icon": "💡"
+  },
+  {
+    "id": "slide-demo",
+    "type": "demo",
+    "title": "Live Demo",
+    "content": "Show the working product. Walk through the main user flow.",
+    "icon": "🖥️"
+  },
+  {
+    "id": "slide-market",
+    "type": "market",
+    "title": "Market Opportunity",
+    "content": "TAM/SAM/SOM. Who are your first 100 customers? What's the wedge?",
+    "icon": "📊"
+  },
+  {
+    "id": "slide-tech",
+    "type": "tech",
+    "title": "Tech Architecture",
+    "content": "Show your stack. Why these choices? What's the technical moat?",
+    "icon": "⚙️"
+  },
+  {
+    "id": "slide-team",
+    "type": "team",
+    "title": "The Team",
+    "content": "Who built this? What unique skills does your team bring?",
+    "icon": "👥"
+  },
+  {
+    "id": "slide-traction",
+    "type": "traction",
+    "title": "Traction & Validation",
+    "content": "Any user feedback? Metrics? Early signs of product-market fit?",
+    "icon": "📈"
+  },
+  {
+    "id": "slide-ask",
+    "type": "ask",
+    "title": "The Ask",
+    "content": "What do you need next? What would you do with prize money or resources?",
+    "icon": "🚀"
+  }
+]

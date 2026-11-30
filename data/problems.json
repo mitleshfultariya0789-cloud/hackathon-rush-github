@@ -1,0 +1,137 @@
+[
+  {
+    "id": "prob-01",
+    "domain": "Fintech",
+    "title": "FairSplit for Freelancers",
+    "description": "Build an invoicing and expense-splitting tool for freelance teams that tracks shared project costs, splits expenses based on contribution hours, and auto-generates tax-ready reports.",
+    "difficulty": 2,
+    "suggestedTech": ["react", "node", "postgres", "stripe-api"],
+    "stretchObjective": "Add real-time currency conversion and multi-currency support."
+  },
+  {
+    "id": "prob-02",
+    "domain": "Health",
+    "title": "MedTrack",
+    "description": "A medication adherence tracker that reminds patients to take their pills, logs side effects, and shares weekly summaries with their doctor via a secure dashboard.",
+    "difficulty": 1,
+    "suggestedTech": ["react", "firebase", "twilio-api"],
+    "stretchObjective": "Integrate wearable data to correlate medication adherence with health metrics."
+  },
+  {
+    "id": "prob-03",
+    "domain": "EdTech",
+    "title": "PeerGrade",
+    "description": "A peer-review platform for coding bootcamps where students review each other's assignments using rubrics, earn reviewer reputation, and get AI-assisted feedback suggestions.",
+    "difficulty": 2,
+    "suggestedTech": ["nextjs", "openai-api", "postgres", "vercel"],
+    "stretchObjective": "Add plagiarism detection and auto-grading for common patterns."
+  },
+  {
+    "id": "prob-04",
+    "domain": "Agri",
+    "title": "CropWatch",
+    "description": "A satellite imagery and weather data dashboard for small-scale farmers to predict crop yields, detect plant diseases early, and get optimal planting schedules.",
+    "difficulty": 3,
+    "suggestedTech": ["python-fastapi", "react", "postgres", "openai-api"],
+    "stretchObjective": "Build an offline-first mobile PWA that works with low connectivity."
+  },
+  {
+    "id": "prob-05",
+    "domain": "Climate",
+    "title": "CarbonLens",
+    "description": "A carbon footprint calculator for small businesses that scans receipts, categorizes spending by emission type, and suggests actionable reduction strategies with ROI estimates.",
+    "difficulty": 2,
+    "suggestedTech": ["nextjs", "openai-api", "supabase", "vercel"],
+    "stretchObjective": "Generate certified carbon offset reports for regulatory compliance."
+  },
+  {
+    "id": "prob-06",
+    "domain": "Logistics",
+    "title": "RouteForge",
+    "description": "An optimized delivery routing engine for local couriers that balances fuel costs, delivery time windows, and vehicle capacity constraints with real-time traffic updates.",
+    "difficulty": 3,
+    "suggestedTech": ["go", "react", "postgres", "docker"],
+    "stretchObjective": "Support multi-depot routing with dynamic driver reassignment."
+  },
+  {
+    "id": "prob-07",
+    "domain": "Social",
+    "title": "VolunteerHub",
+    "description": "A matching platform that connects volunteers with local nonprofits based on skills, availability, and location, with built-in scheduling and impact tracking.",
+    "difficulty": 1,
+    "suggestedTech": ["nextjs", "supabase", "vercel"],
+    "stretchObjective": "Add a volunteer portfolio with verified hours and skill badges."
+  },
+  {
+    "id": "prob-08",
+    "domain": "DevTools",
+    "title": "LogLens",
+    "description": "A lightweight log viewer and analyzer for indie developers that ingests structured logs, detects anomaly patterns, and sends smart alerts without expensive observability platforms.",
+    "difficulty": 2,
+    "suggestedTech": ["bun", "react", "sqlite", "docker"],
+    "stretchObjective": "Support distributed tracing correlation across microservices."
+  },
+  {
+    "id": "prob-09",
+    "domain": "Fintech",
+    "title": "BudgetBuddy",
+    "description": "An AI-powered personal finance coach that analyzes bank transaction data, categorizes spending patterns, and delivers weekly nudges to help users save toward goals.",
+    "difficulty": 2,
+    "suggestedTech": ["nextjs", "openai-api", "postgres", "vercel"],
+    "stretchObjective": "Build a conversational chatbot interface for spending queries."
+  },
+  {
+    "id": "prob-10",
+    "domain": "Health",
+    "title": "MindPulse",
+    "description": "A mental health check-in app that uses daily micro-surveys, mood journaling, and guided breathing exercises, then generates weekly wellness trend reports.",
+    "difficulty": 1,
+    "suggestedTech": ["react", "firebase", "vercel"],
+    "stretchObjective": "Add therapist dashboard with anonymized aggregate insights."
+  },
+  {
+    "id": "prob-11",
+    "domain": "EdTech",
+    "title": "SkillForge",
+    "description": "A gamified skill tree platform where learners unlock programming concepts through mini-challenges, earn XP, and compete on leaderboards with spaced-repetition review.",
+    "difficulty": 2,
+    "suggestedTech": ["nextjs", "mongodb", "vercel"],
+    "stretchObjective": "Add an AI tutor that generates personalized challenge variants."
+  },
+  {
+    "id": "prob-12",
+    "domain": "Climate",
+    "title": "EcoSwap",
+    "description": "A neighborhood marketplace for swapping, lending, and donating household items to reduce waste, with gamified sustainability scores and impact metrics.",
+    "difficulty": 1,
+    "suggestedTech": ["nextjs", "supabase", "vercel"],
+    "stretchObjective": "Integrate with local recycling centers for items nobody claims."
+  },
+  {
+    "id": "prob-13",
+    "domain": "Logistics",
+    "title": "DockSync",
+    "description": "A warehouse dock scheduling tool that coordinates inbound truck arrivals, allocates loading bays in real-time, and reduces driver wait times with SMS notifications.",
+    "difficulty": 3,
+    "suggestedTech": ["node", "react", "postgres", "docker"],
+    "stretchObjective": "Predict delays using historical traffic patterns and weather data."
+  },
+  {
+    "id": "prob-14",
+    "domain": "DevTools",
+    "title": "EnvGuard",
+    "description": "A secrets management CLI that scans repos for leaked credentials, rotates compromised keys, and enforces .env hygiene across development teams with pre-commit hooks.",
+    "difficulty": 2,
+    "suggestedTech": ["node", "sqlite", "docker"],
+    "stretchObjective": "Build a VS Code extension for real-time secret detection."
+  },
+  {
+    "id": "prob-15",
+    "domain": "Social",
+    "title": "StoryBridge",
+    "description": "An intergenerational storytelling platform where seniors record life stories through guided prompts, and families preserve them as illustrated digital books with AI narration.",
+    "difficulty": 2,
+    "suggestedTech": ["nextjs", "openai-api", "supabase", "vercel"],
+    "stretchObjective": "Generate audio narration with voice cloning for personalized keepsakes."
+  }
+]

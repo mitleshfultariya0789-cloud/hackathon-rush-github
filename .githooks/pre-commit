@@ -1,0 +1,13 @@
+#!/bin/sh
+set -e
+
+if git diff --cached --name-only | grep -E '^\.env(\..+)?$' | grep -vE '^\.env\.example$' >/dev/null 2>&1; then
+  echo "ERROR: Attempted to commit a .env file. Unstage it before committing."
+  exit 1
+fi
+
+if command -v gitleaks >/dev/null 2>&1; then
+  gitleaks protect --staged --verbose --config .gitleaks.toml
+fi
+
+node tests/scripts/secret-scan.mjs

@@ -1,0 +1,212 @@
+[
+  {
+    "id": "tech-01", "name": "Next.js", "category": "frontend",
+    "tags": ["mature", "fast", "scalable"],
+    "effects": { "execution": 12, "feasibility": 10, "b2b": 5, "pitch": 8 },
+    "risk": 10, "note": "Full-stack React framework with great DX and Vercel integration."
+  },
+  {
+    "id": "tech-02", "name": "React", "category": "frontend",
+    "tags": ["mature", "scalable"],
+    "effects": { "execution": 10, "feasibility": 12, "b2b": 4, "pitch": 6 },
+    "risk": 8, "note": "Industry standard UI library with massive ecosystem."
+  },
+  {
+    "id": "tech-03", "name": "Vue.js", "category": "frontend",
+    "tags": ["mature", "fast"],
+    "effects": { "execution": 10, "feasibility": 10, "b2b": 3, "pitch": 5 },
+    "risk": 12, "note": "Progressive framework. Great docs but smaller talent pool."
+  },
+  {
+    "id": "tech-04", "name": "Svelte", "category": "frontend",
+    "tags": ["new", "fast"],
+    "effects": { "execution": 8, "feasibility": 8, "b2b": 2, "pitch": 10 },
+    "risk": 25, "note": "Compiler-based, tiny bundles. Judges love novelty but it's risky."
+  },
+  {
+    "id": "tech-05", "name": "Astro", "category": "frontend",
+    "tags": ["new", "fast"],
+    "effects": { "execution": 7, "feasibility": 9, "b2b": 2, "pitch": 9 },
+    "risk": 22, "note": "Content-first framework. Great for static sites, less for apps."
+  },
+  {
+    "id": "tech-06", "name": "HTMX", "category": "frontend",
+    "tags": ["new", "fast", "risky"],
+    "effects": { "execution": 6, "feasibility": 7, "b2b": 1, "pitch": 12 },
+    "risk": 35, "note": "Hypermedia approach. Very trendy but limited ecosystem."
+  },
+  {
+    "id": "tech-07", "name": "Angular", "category": "frontend",
+    "tags": ["mature", "scalable"],
+    "effects": { "execution": 8, "feasibility": 12, "b2b": 8, "pitch": 3 },
+    "risk": 15, "note": "Enterprise-grade. Solid but heavy for hackathon speed."
+  },
+  {
+    "id": "tech-08", "name": "Node.js", "category": "backend",
+    "tags": ["mature", "fast", "scalable"],
+    "effects": { "execution": 10, "feasibility": 12, "b2b": 6, "pitch": 5 },
+    "risk": 8, "note": "Ubiquitous JS runtime. Fast to prototype, known by everyone."
+  },
+  {
+    "id": "tech-09", "name": "Bun", "category": "backend",
+    "tags": ["new", "fast", "risky"],
+    "effects": { "execution": 8, "feasibility": 7, "b2b": 3, "pitch": 11 },
+    "risk": 30, "note": "Blazing fast but ecosystem gaps may bite during the hackathon."
+  },
+  {
+    "id": "tech-10", "name": "FastAPI", "category": "backend",
+    "tags": ["fast", "mature"],
+    "effects": { "execution": 11, "feasibility": 10, "b2b": 5, "pitch": 7 },
+    "risk": 12, "note": "Python async framework. Great for ML/AI integration."
+  },
+  {
+    "id": "tech-11", "name": "Django", "category": "backend",
+    "tags": ["mature", "scalable"],
+    "effects": { "execution": 9, "feasibility": 14, "b2b": 7, "pitch": 4 },
+    "risk": 10, "note": "Batteries-included. Admin panel for free but slower iteration."
+  },
+  {
+    "id": "tech-12", "name": "Go (net/http)", "category": "backend",
+    "tags": ["fast", "scalable"],
+    "effects": { "execution": 7, "feasibility": 11, "b2b": 6, "pitch": 8 },
+    "risk": 20, "note": "High performance. Great for infra-heavy projects, slower to prototype."
+  },
+  {
+    "id": "tech-13", "name": "Express.js", "category": "backend",
+    "tags": ["mature", "fast"],
+    "effects": { "execution": 9, "feasibility": 10, "b2b": 5, "pitch": 4 },
+    "risk": 10, "note": "Minimalist Node framework. Everyone knows it."
+  },
+  {
+    "id": "tech-14", "name": "Hono", "category": "backend",
+    "tags": ["new", "fast"],
+    "effects": { "execution": 8, "feasibility": 8, "b2b": 3, "pitch": 10 },
+    "risk": 22, "note": "Edge-first framework. Fast and modern but less battle-tested."
+  },
+  {
+    "id": "tech-15", "name": "Rails", "category": "backend",
+    "tags": ["mature", "fast"],
+    "effects": { "execution": 11, "feasibility": 11, "b2b": 5, "pitch": 5 },
+    "risk": 15, "note": "Convention over configuration. Fast prototyping, big framework."
+  },
+  {
+    "id": "tech-16", "name": "PostgreSQL", "category": "database",
+    "tags": ["mature", "scalable"],
+    "effects": { "execution": 8, "feasibility": 14, "b2b": 8, "pitch": 4 },
+    "risk": 8, "note": "Rock-solid relational DB. Enterprise judges love it."
+  },
+  {
+    "id": "tech-17", "name": "MongoDB", "category": "database",
+    "tags": ["mature", "fast"],
+    "effects": { "execution": 10, "feasibility": 9, "b2b": 5, "pitch": 5 },
+    "risk": 15, "note": "Flexible schema. Fast to start but can get messy."
+  },
+  {
+    "id": "tech-18", "name": "Supabase", "category": "database",
+    "tags": ["new", "fast", "scalable"],
+    "effects": { "execution": 12, "feasibility": 11, "b2b": 6, "pitch": 9 },
+    "risk": 12, "note": "Open-source Firebase alternative. Auth + DB + storage in one."
+  },
+  {
+    "id": "tech-19", "name": "Firebase", "category": "database",
+    "tags": ["mature", "fast"],
+    "effects": { "execution": 12, "feasibility": 10, "b2b": 4, "pitch": 6 },
+    "risk": 15, "note": "Quick setup but vendor lock-in. Business judges may frown."
+  },
+  {
+    "id": "tech-20", "name": "SQLite", "category": "database",
+    "tags": ["mature", "fast"],
+    "effects": { "execution": 9, "feasibility": 8, "b2b": 3, "pitch": 5 },
+    "risk": 10, "note": "Zero-config embedded DB. Perfect for demos, questionable for scale."
+  },
+  {
+    "id": "tech-21", "name": "PlanetScale", "category": "database",
+    "tags": ["new", "scalable"],
+    "effects": { "execution": 8, "feasibility": 12, "b2b": 7, "pitch": 8 },
+    "risk": 18, "note": "Serverless MySQL. Great pitch story but setup takes time."
+  },
+  {
+    "id": "tech-22", "name": "Redis", "category": "database",
+    "tags": ["mature", "fast", "scalable"],
+    "effects": { "execution": 6, "feasibility": 8, "b2b": 5, "pitch": 4 },
+    "risk": 12, "note": "In-memory cache. Pairs well as a secondary store."
+  },
+  {
+    "id": "tech-23", "name": "Vercel", "category": "infra",
+    "tags": ["mature", "fast"],
+    "effects": { "execution": 10, "feasibility": 9, "b2b": 4, "pitch": 8 },
+    "risk": 5, "note": "One-click deploy for Next.js. Fast and reliable."
+  },
+  {
+    "id": "tech-24", "name": "AWS (Lambda + S3)", "category": "infra",
+    "tags": ["mature", "scalable"],
+    "effects": { "execution": 6, "feasibility": 14, "b2b": 10, "pitch": 5 },
+    "risk": 25, "note": "Enterprise-grade but IAM setup can eat hours."
+  },
+  {
+    "id": "tech-25", "name": "Docker", "category": "infra",
+    "tags": ["mature", "scalable"],
+    "effects": { "execution": 5, "feasibility": 12, "b2b": 7, "pitch": 6 },
+    "risk": 18, "note": "Containerization. Great for reproducibility, slow to debug."
+  },
+  {
+    "id": "tech-26", "name": "Fly.io", "category": "infra",
+    "tags": ["new", "fast"],
+    "effects": { "execution": 9, "feasibility": 9, "b2b": 4, "pitch": 8 },
+    "risk": 15, "note": "Deploy anywhere. Edge deployment with global distribution."
+  },
+  {
+    "id": "tech-27", "name": "Railway", "category": "infra",
+    "tags": ["new", "fast"],
+    "effects": { "execution": 10, "feasibility": 8, "b2b": 3, "pitch": 7 },
+    "risk": 12, "note": "Instant backend deploys. Developer-friendly but limited config."
+  },
+  {
+    "id": "tech-28", "name": "Cloudflare Workers", "category": "infra",
+    "tags": ["new", "fast", "scalable"],
+    "effects": { "execution": 7, "feasibility": 10, "b2b": 5, "pitch": 10 },
+    "risk": 20, "note": "Edge computing. Impressive latency numbers for the pitch."
+  },
+  {
+    "id": "tech-29", "name": "OpenAI API", "category": "ai",
+    "tags": ["new", "risky"],
+    "effects": { "execution": 5, "feasibility": 6, "b2b": 8, "pitch": 14 },
+    "risk": 30, "note": "Powerful but rate limits, costs, and downtime can strike mid-demo."
+  },
+  {
+    "id": "tech-30", "name": "Hugging Face Models", "category": "ai",
+    "tags": ["new", "risky"],
+    "effects": { "execution": 4, "feasibility": 5, "b2b": 6, "pitch": 12 },
+    "risk": 35, "note": "Open-source ML models. Impressive but heavy compute needs."
+  },
+  {
+    "id": "tech-31", "name": "LangChain", "category": "ai",
+    "tags": ["new", "risky"],
+    "effects": { "execution": 4, "feasibility": 5, "b2b": 7, "pitch": 13 },
+    "risk": 32, "note": "LLM orchestration. Buzzworthy but adds complexity layers."
+  },
+  {
+    "id": "tech-32", "name": "Ollama (Local LLM)", "category": "ai",
+    "tags": ["new", "risky"],
+    "effects": { "execution": 3, "feasibility": 4, "b2b": 5, "pitch": 11 },
+    "risk": 40, "note": "Run LLMs locally. No API costs but needs beefy hardware."
+  },
+  {
+    "id": "tech-33", "name": "Replicate", "category": "ai",
+    "tags": ["new", "fast"],
+    "effects": { "execution": 6, "feasibility": 6, "b2b": 6, "pitch": 10 },
+    "risk": 25, "note": "API for open-source models. Easy but costs add up."
+  },
+  {
+    "id": "tech-34", "name": "TensorFlow.js", "category": "ai",
+    "tags": ["mature", "risky"],
+    "effects": { "execution": 4, "feasibility": 7, "b2b": 5, "pitch": 9 },
+    "risk": 28, "note": "In-browser ML. Cool demo potential but limited model support."
+  },
+  {
+    "id": "tech-35", "name": "Tailwind CSS", "category": "frontend",
+    "tags": ["mature", "fast"],
+    "effects": { "execution": 8, "feasibility": 7, "b2b": 2, "pitch": 7 },
+    "risk": 5, "note": "Utility-first CSS. Speeds up UI development massively."
+  }
+]

@@ -1,0 +1,11 @@
+title = "CodeSprint Security Gitleaks Config"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Ignore example env file and lockfile hashes"
+paths = [
+  '''^\.env\.example$''',
+  '''^package-lock\.json$''',
+]

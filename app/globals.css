@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-inter: "Inter", system-ui, sans-serif;
+    --font-mono: "JetBrains Mono", monospace;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+
+  * {
+    @apply border-card-border;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  [tabindex]:focus-visible {
+    @apply outline-none ring-2 ring-white ring-offset-2 ring-offset-background;
+  }
+}
+
+@layer components {
+  .label {
+    @apply text-[10px] font-semibold uppercase tracking-widest text-zinc-400;
+  }
+
+  .card {
+    @apply rounded-lg border border-card-border bg-card p-4;
+  }
+
+  .btn-primary {
+    @apply rounded-md bg-foreground px-4 py-2 text-sm font-semibold text-background transition-colors hover:bg-zinc-200 active:bg-zinc-300 disabled:cursor-not-allowed disabled:opacity-40;
+  }
+
+  .btn-secondary {
+    @apply rounded-md border border-card-border bg-card px-4 py-2 text-sm font-semibold text-foreground transition-colors hover:bg-zinc-800 active:bg-zinc-700 disabled:cursor-not-allowed disabled:opacity-40;
+  }
+}

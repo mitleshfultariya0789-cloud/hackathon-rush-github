@@ -1,0 +1,237 @@
+[
+  {
+    "id": "evt-01", "title": "Critical Bug Found", "text": "A critical bug has surfaced in the authentication flow. Users can't log in!",
+    "choices": [
+      { "label": "Drop everything and fix it now", "effects": { "execution": 8, "feasibility": 4 }, "crewEffects": [{ "targetRole": "backend", "energy": -15 }] },
+      { "label": "Apply a quick patch and revisit later", "effects": { "execution": 3, "feasibility": -2 }, "crewEffects": [{ "targetRole": "backend", "energy": -5 }] },
+      { "label": "Demo without the login flow", "effects": { "execution": -3, "pitch": -5 }, "crewEffects": [] }
+    ]
+  },
+  {
+    "id": "evt-02", "title": "API Rate Limited", "text": "Your third-party API provider just rate-limited your account mid-development!",
+    "choices": [
+      { "label": "Switch to mock data for the demo", "effects": { "execution": 4, "pitch": -3 }, "crewEffects": [{ "targetRole": "backend", "energy": -8 }] },
+      { "label": "Implement a local fallback", "effects": { "execution": 2, "feasibility": 5 }, "crewEffects": [{ "targetRole": "backend", "energy": -12 }] },
+      { "label": "Wait and hope it resets soon", "effects": { "execution": -5, "feasibility": -2 }, "crewEffects": [{ "targetRole": "backend", "morale": -10 }] }
+    ]
+  },
+  {
+    "id": "evt-03", "title": "Teammate Burnout", "text": "Your designer has been working 16 hours straight and is falling asleep at their keyboard.",
+    "choices": [
+      { "label": "Let them take a 2-hour nap", "effects": { "execution": -2 }, "crewEffects": [{ "targetRole": "designer", "energy": 25, "morale": 15 }] },
+      { "label": "Coffee and push through", "effects": { "execution": 2 }, "crewEffects": [{ "targetRole": "designer", "energy": -10, "morale": -15 }] },
+      { "label": "Redistribute their tasks", "effects": { "execution": -1 }, "crewEffects": [{ "targetRole": "frontend", "energy": -8 }, { "targetRole": "designer", "morale": 10 }] }
+    ]
+  },
+  {
+    "id": "evt-04", "title": "Wi-Fi Outage", "text": "The venue Wi-Fi just went down. Everyone's losing their connections!",
+    "choices": [
+      { "label": "Hotspot from your phone", "effects": { "execution": -1 }, "crewEffects": [{ "targetRole": "pm", "energy": -5 }] },
+      { "label": "Work offline on cached code", "effects": { "execution": -4, "feasibility": 2 }, "crewEffects": [] },
+      { "label": "Take a team break until it's back", "effects": { "execution": -6 }, "crewEffects": [{ "targetRole": "frontend", "morale": 5 }, { "targetRole": "backend", "morale": 5 }] }
+    ]
+  },
+  {
+    "id": "evt-05", "title": "Mentor Visit", "text": "A senior engineer from a top company stops by your table and offers advice.",
+    "choices": [
+      { "label": "Ask for technical guidance", "effects": { "execution": 5, "feasibility": 6 }, "crewEffects": [{ "targetRole": "backend", "skill": 5 }] },
+      { "label": "Ask for pitch coaching", "effects": { "pitch": 8, "b2b": 4 }, "crewEffects": [{ "targetRole": "pm", "skill": 5 }] },
+      { "label": "Ask for networking intros", "effects": { "b2b": 7 }, "crewEffects": [{ "targetRole": "pm", "morale": 10 }] }
+    ]
+  },
+  {
+    "id": "evt-06", "title": "Brilliant Idea", "text": "A teammate has a flash of inspiration for a killer feature that could differentiate your product!",
+    "choices": [
+      { "label": "Pivot to include it", "effects": { "pitch": 8, "execution": -4 }, "crewEffects": [{ "targetRole": "frontend", "morale": 10 }] },
+      { "label": "Note it for the pitch but don't build it", "effects": { "pitch": 4, "execution": 1 }, "crewEffects": [] },
+      { "label": "Stay focused on the plan", "effects": { "execution": 3 }, "crewEffects": [{ "targetRole": "frontend", "morale": -5 }] }
+    ]
+  },
+  {
+    "id": "evt-07", "title": "Merge Conflict Chaos", "text": "Three people pushed to main at the same time. Massive merge conflicts everywhere!",
+    "choices": [
+      { "label": "Stop and resolve all conflicts carefully", "effects": { "execution": 4, "feasibility": 3 }, "crewEffects": [{ "targetRole": "devops", "energy": -12 }] },
+      { "label": "Force push and hope for the best", "effects": { "execution": -2, "feasibility": -5 }, "crewEffects": [{ "targetRole": "devops", "morale": -10 }] },
+      { "label": "Roll back and re-merge one by one", "effects": { "execution": 2, "feasibility": 5 }, "crewEffects": [{ "targetRole": "devops", "energy": -18 }] }
+    ]
+  },
+  {
+    "id": "evt-08", "title": "Demo Crash", "text": "During a practice run your app crashes spectacularly in front of a passerby judge.",
+    "choices": [
+      { "label": "Add error boundaries and fallback UI", "effects": { "pitch": 3, "feasibility": 5 }, "crewEffects": [{ "targetRole": "frontend", "energy": -10 }] },
+      { "label": "Prepare a backup video demo", "effects": { "pitch": 5 }, "crewEffects": [{ "targetRole": "pm", "energy": -8 }] },
+      { "label": "Pretend it didn't happen and wing it", "effects": { "pitch": -6 }, "crewEffects": [] }
+    ]
+  },
+  {
+    "id": "evt-09", "title": "Free Pizza Arrived", "text": "The organizers brought pizza! Team morale is boosted.",
+    "choices": [
+      { "label": "Team lunch break together", "effects": { "execution": -1 }, "crewEffects": [{ "targetRole": "frontend", "morale": 10, "energy": 10 }, { "targetRole": "backend", "morale": 10, "energy": 10 }] },
+      { "label": "Eat while coding", "effects": { "execution": 1 }, "crewEffects": [{ "targetRole": "frontend", "energy": 5 }, { "targetRole": "backend", "energy": 5 }] }
+    ]
+  },
+  {
+    "id": "evt-10", "title": "Competitor Recon", "text": "You overhear a competing team's pitch practice. They're building something very similar!",
+    "choices": [
+      { "label": "Double down on your unique angle", "effects": { "pitch": 6, "b2b": 3 }, "crewEffects": [{ "targetRole": "pm", "morale": 5 }] },
+      { "label": "Pivot to differentiate aggressively", "effects": { "pitch": 4, "execution": -6 }, "crewEffects": [{ "targetRole": "pm", "energy": -10 }] },
+      { "label": "Ignore it and stay the course", "effects": { "execution": 2 }, "crewEffects": [] }
+    ]
+  },
+  {
+    "id": "evt-11", "title": "Scope Creep Alert", "text": "The PM wants to add three more features to the roadmap with 4 hours left.",
+    "choices": [
+      { "label": "Hard no — ship what we have", "effects": { "execution": 5, "feasibility": 3 }, "crewEffects": [{ "targetRole": "pm", "morale": -8 }] },
+      { "label": "Pick the highest-impact one only", "effects": { "execution": 1, "pitch": 4 }, "crewEffects": [{ "targetRole": "pm", "morale": 5 }] },
+      { "label": "Try to squeeze them all in", "effects": { "execution": -6, "feasibility": -4 }, "crewEffects": [{ "targetRole": "frontend", "energy": -15 }, { "targetRole": "backend", "energy": -15 }] }
+    ]
+  },
+  {
+    "id": "evt-12", "title": "Design Inspiration", "text": "Your designer found a crisp design system on a UI showcase that could elevate the interface!",
+    "choices": [
+      { "label": "Adopt it — revamp the UI", "effects": { "pitch": 7, "execution": -3 }, "crewEffects": [{ "targetRole": "designer", "morale": 15, "energy": -10 }] },
+      { "label": "Borrow key elements only", "effects": { "pitch": 4 }, "crewEffects": [{ "targetRole": "designer", "morale": 5, "energy": -5 }] },
+      { "label": "Stick with current design", "effects": { "execution": 2 }, "crewEffects": [{ "targetRole": "designer", "morale": -5 }] }
+    ]
+  },
+  {
+    "id": "evt-13", "title": "Database Migration Fail", "text": "A schema change just broke all your seed data. The database needs to be rebuilt.",
+    "choices": [
+      { "label": "Roll back and fix the migration", "effects": { "execution": 3, "feasibility": 4 }, "crewEffects": [{ "targetRole": "backend", "energy": -12 }] },
+      { "label": "Nuke it and re-seed from scratch", "effects": { "execution": -2, "feasibility": 2 }, "crewEffects": [{ "targetRole": "backend", "energy": -8 }] },
+      { "label": "Use hardcoded data for the demo", "effects": { "execution": 1, "feasibility": -6 }, "crewEffects": [] }
+    ]
+  },
+  {
+    "id": "evt-14", "title": "Investor Walkby", "text": "An investor is making rounds and pauses at your table. Quick — say something impressive!",
+    "choices": [
+      { "label": "Give an impromptu pitch", "effects": { "pitch": 5, "b2b": 8 }, "crewEffects": [{ "targetRole": "pm", "energy": -5, "morale": 10 }] },
+      { "label": "Show the working demo", "effects": { "pitch": 6, "b2b": 5 }, "crewEffects": [{ "targetRole": "frontend", "morale": 5 }] },
+      { "label": "Wave politely and keep coding", "effects": { "execution": 2 }, "crewEffects": [] }
+    ]
+  },
+  {
+    "id": "evt-15", "title": "Dependency Vulnerability", "text": "GitHub just flagged a critical vulnerability in one of your npm packages!",
+    "choices": [
+      { "label": "Update the package immediately", "effects": { "feasibility": 5, "execution": 2 }, "crewEffects": [{ "targetRole": "devops", "energy": -8 }] },
+      { "label": "Ignore it — it's a hackathon", "effects": { "execution": 2, "feasibility": -4 }, "crewEffects": [] },
+      { "label": "Replace with an alternative package", "effects": { "feasibility": 3, "execution": -3 }, "crewEffects": [{ "targetRole": "backend", "energy": -10 }] }
+    ]
+  },
+  {
+    "id": "evt-16", "title": "Energy Drinks Kickin' In", "text": "Someone brought a case of energy drinks. The team is wired!",
+    "choices": [
+      { "label": "Ride the caffeine wave — sprint!", "effects": { "execution": 5 }, "crewEffects": [{ "targetRole": "frontend", "energy": 15, "morale": 5 }, { "targetRole": "backend", "energy": 15, "morale": 5 }] },
+      { "label": "Moderate consumption — stay steady", "effects": { "execution": 2 }, "crewEffects": [{ "targetRole": "frontend", "energy": 8 }, { "targetRole": "backend", "energy": 8 }] }
+    ]
+  },
+  {
+    "id": "evt-17", "title": "AI Autocomplete Overuse", "text": "Your backend dev has been blindly accepting AI code suggestions. The codebase is a mess.",
+    "choices": [
+      { "label": "Code review and clean up", "effects": { "execution": 3, "feasibility": 6 }, "crewEffects": [{ "targetRole": "backend", "energy": -10 }] },
+      { "label": "It works, don't touch it", "effects": { "execution": 1, "feasibility": -4 }, "crewEffects": [] },
+      { "label": "Rewrite the worst parts", "effects": { "execution": -2, "feasibility": 8 }, "crewEffects": [{ "targetRole": "backend", "energy": -15 }] }
+    ]
+  },
+  {
+    "id": "evt-18", "title": "Team Disagreement", "text": "The designer and backend dev are arguing about the data model for the main feature.",
+    "choices": [
+      { "label": "Mediate and find a compromise", "effects": { "execution": 1 }, "crewEffects": [{ "targetRole": "designer", "morale": 5 }, { "targetRole": "backend", "morale": 5 }, { "targetRole": "pm", "energy": -8 }] },
+      { "label": "Side with the backend dev", "effects": { "feasibility": 4 }, "crewEffects": [{ "targetRole": "designer", "morale": -15 }, { "targetRole": "backend", "morale": 10 }] },
+      { "label": "Side with the designer", "effects": { "pitch": 4 }, "crewEffects": [{ "targetRole": "designer", "morale": 10 }, { "targetRole": "backend", "morale": -15 }] }
+    ]
+  },
+  {
+    "id": "evt-19", "title": "Spontaneous User Test", "text": "A random attendee offers to test your app. They find it confusing.",
+    "choices": [
+      { "label": "Iterate on UX based on feedback", "effects": { "pitch": 6, "execution": -2 }, "crewEffects": [{ "targetRole": "designer", "energy": -8 }] },
+      { "label": "Add a quick onboarding tooltip", "effects": { "pitch": 3, "execution": -1 }, "crewEffects": [{ "targetRole": "frontend", "energy": -5 }] },
+      { "label": "They're not our target user", "effects": { "execution": 1 }, "crewEffects": [] }
+    ]
+  },
+  {
+    "id": "evt-20", "title": "Power Outlet War", "text": "Your table's power strip is shared with two other teams. Laptops are dying.",
+    "choices": [
+      { "label": "Negotiate a sharing schedule", "effects": { "execution": -1 }, "crewEffects": [{ "targetRole": "pm", "energy": -5, "morale": 5 }] },
+      { "label": "Find another outlet across the room", "effects": { "execution": -2 }, "crewEffects": [{ "targetRole": "pm", "energy": -3 }] },
+      { "label": "Battery saver mode on all devices", "effects": { "execution": -1 }, "crewEffects": [{ "targetRole": "frontend", "morale": -5 }, { "targetRole": "backend", "morale": -5 }] }
+    ]
+  },
+  {
+    "id": "evt-21", "title": "Live Demo Goes Viral", "text": "Someone tweeted a photo of your app and it's getting traction on social media!",
+    "choices": [
+      { "label": "Ride the hype — polish the demo", "effects": { "pitch": 8, "b2b": 6 }, "crewEffects": [{ "targetRole": "pm", "morale": 15 }] },
+      { "label": "Stay humble and keep building", "effects": { "execution": 3 }, "crewEffects": [{ "targetRole": "pm", "morale": 5 }] }
+    ]
+  },
+  {
+    "id": "evt-22", "title": "Open Source Discovery", "text": "You found an open-source library that does 70% of your core feature!",
+    "choices": [
+      { "label": "Integrate it and save hours", "effects": { "execution": 8, "feasibility": -3 }, "crewEffects": [{ "targetRole": "backend", "energy": 10, "morale": 10 }] },
+      { "label": "Study it but build your own", "effects": { "execution": -1, "feasibility": 5 }, "crewEffects": [{ "targetRole": "backend", "skill": 5 }] },
+      { "label": "Mention it in pitch as prior art", "effects": { "pitch": 3, "b2b": 2 }, "crewEffects": [] }
+    ]
+  },
+  {
+    "id": "evt-23", "title": "Late Night Existential Crisis", "text": "At 3 AM your frontend dev questions if the whole idea is even good.",
+    "choices": [
+      { "label": "Pep talk and rally the team", "effects": { "execution": 1 }, "crewEffects": [{ "targetRole": "frontend", "morale": 15 }, { "targetRole": "pm", "energy": -5 }] },
+      { "label": "Acknowledge doubts and refocus", "effects": { "execution": 2 }, "crewEffects": [{ "targetRole": "frontend", "morale": 8 }] },
+      { "label": "It's 3 AM — everyone take a break", "effects": { "execution": -3 }, "crewEffects": [{ "targetRole": "frontend", "energy": 15, "morale": 10 }, { "targetRole": "backend", "energy": 15 }] }
+    ]
+  },
+  {
+    "id": "evt-24", "title": "Hardware Failure", "text": "Your backend dev's laptop screen just died. Black screen of death.",
+    "choices": [
+      { "label": "Pair program on another machine", "effects": { "execution": -2 }, "crewEffects": [{ "targetRole": "backend", "morale": -8 }, { "targetRole": "frontend", "energy": -5 }] },
+      { "label": "Borrow a spare from organizers", "effects": { "execution": -1 }, "crewEffects": [{ "targetRole": "backend", "morale": -3, "energy": -5 }] },
+      { "label": "They code blind via SSH from phone", "effects": { "execution": -5, "pitch": 3 }, "crewEffects": [{ "targetRole": "backend", "morale": -15, "energy": -15 }] }
+    ]
+  },
+  {
+    "id": "evt-25", "title": "Organizer Announcement", "text": "The organizers extend the deadline by 1 hour! Extra time!",
+    "choices": [
+      { "label": "Use it to polish the pitch", "effects": { "pitch": 6 }, "crewEffects": [{ "targetRole": "pm", "morale": 10 }] },
+      { "label": "Squeeze in one more feature", "effects": { "execution": 4, "pitch": -1 }, "crewEffects": [{ "targetRole": "frontend", "energy": -8 }] },
+      { "label": "Use it for testing and bug fixes", "effects": { "feasibility": 6 }, "crewEffects": [{ "targetRole": "devops", "energy": -5 }] }
+    ]
+  },
+  {
+    "id": "evt-26", "title": "Sponsor Prize Revealed", "text": "A sponsor just announced a special prize for the best use of their API!",
+    "choices": [
+      { "label": "Integrate their API for the bonus prize", "effects": { "b2b": 8, "execution": -4 }, "crewEffects": [{ "targetRole": "backend", "energy": -10 }] },
+      { "label": "Mention them in the pitch deck", "effects": { "b2b": 4 }, "crewEffects": [] },
+      { "label": "Stay focused on the main prize", "effects": { "execution": 2 }, "crewEffects": [] }
+    ]
+  },
+  {
+    "id": "evt-27", "title": "Accidental Deletion", "text": "Someone accidentally deleted the components folder! Do you have version control?",
+    "choices": [
+      { "label": "Git restore — phew!", "effects": { "execution": 1, "feasibility": 3 }, "crewEffects": [{ "targetRole": "devops", "morale": 5 }] },
+      { "label": "No git — rebuild from memory", "effects": { "execution": -8, "feasibility": -4 }, "crewEffects": [{ "targetRole": "frontend", "energy": -20, "morale": -15 }] }
+    ]
+  },
+  {
+    "id": "evt-28", "title": "Judge Preview", "text": "One of the judges asks for a sneak peek at your project 2 hours before presentations.",
+    "choices": [
+      { "label": "Show them the working prototype", "effects": { "pitch": 5 }, "crewEffects": [{ "targetRole": "pm", "morale": 8 }] },
+      { "label": "Tell them to wait for the official pitch", "effects": { "execution": 2, "pitch": -1 }, "crewEffects": [] },
+      { "label": "Show slides only — build suspense", "effects": { "pitch": 3, "b2b": 2 }, "crewEffects": [{ "targetRole": "pm", "morale": 5 }] }
+    ]
+  },
+  {
+    "id": "evt-29", "title": "DevOps Hero Moment", "text": "Your DevOps person sets up a fully automated deploy pipeline. Every push goes live!",
+    "choices": [
+      { "label": "Demo the live deploy in pitch", "effects": { "pitch": 7, "feasibility": 5 }, "crewEffects": [{ "targetRole": "devops", "morale": 15 }] },
+      { "label": "Great — focus on features now", "effects": { "execution": 4 }, "crewEffects": [{ "targetRole": "devops", "morale": 8 }] }
+    ]
+  },
+  {
+    "id": "evt-30", "title": "Imposter Syndrome Wave", "text": "Half the team is feeling inadequate after seeing other teams' projects.",
+    "choices": [
+      { "label": "Team huddle — focus on our strengths", "effects": { "execution": 1, "pitch": 2 }, "crewEffects": [{ "targetRole": "frontend", "morale": 10 }, { "targetRole": "backend", "morale": 10 }, { "targetRole": "designer", "morale": 10 }] },
+      { "label": "Channel it into motivation", "effects": { "execution": 3 }, "crewEffects": [{ "targetRole": "frontend", "morale": 3 }, { "targetRole": "backend", "morale": 3 }] },
+      { "label": "Remind them: comparison is the thief of joy", "effects": { "pitch": 1 }, "crewEffects": [{ "targetRole": "frontend", "morale": 8 }, { "targetRole": "backend", "morale": 8 }, { "targetRole": "designer", "morale": 8 }] }
+    ]
+  }
+]
