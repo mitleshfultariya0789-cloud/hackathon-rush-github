@@ -15,7 +15,7 @@ import {
 } from "@dnd-kit/core";
 import { useGameStore, validatePhaseTransition } from "@/store/gameStore";
 import type { Avatar, CrewMember, Personality, Role } from "@/types";
-import { GripVertical, Plus, ShieldCheck, Trash2, UserPlus, Users } from "lucide-react";
+import { BookOpen, GripVertical, Plus, ShieldCheck, Trash2, UserPlus, Users } from "lucide-react";
 
 const AVATARS: Avatar[] = ["🧑‍💻", "👩‍💻", "🧑‍🔬", "👩‍🎨", "🧑‍🚀", "👨‍💼", "👩‍🔧", "🤖"];
 
@@ -241,6 +241,44 @@ export function LobbyPhase({ isReadOnly }: { isReadOnly: boolean }) {
             </div>
           </div>
         </div>
+
+        {/* New Player Quick Briefing */}
+        <section
+          aria-label="Game overview and steps"
+          className="card border-zinc-800 bg-zinc-950/70"
+        >
+          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-card-border pb-2.5">
+            <div className="flex items-center gap-2 font-mono text-xs font-bold uppercase tracking-wider text-zinc-100">
+              <BookOpen className="h-3.5 w-3.5 text-accent-amber" />
+              <span>WELCOME TO CODESPRINT — HOW THIS 11-ROUND HACKATHON WORKS</span>
+            </div>
+            <span className="font-mono text-[11px] text-zinc-400">
+              GOAL: SCORE /50 ACROSS 4 METERS + 3 JUDGES (CLICK &ldquo;HOW TO PLAY&rdquo; ABOVE ANYTIME)
+            </span>
+          </div>
+          <div className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-4">
+            {[
+              ["1. Lobby", "Pick leader & 3–6 crew"],
+              ["2. Problem", "Draw challenge (2 rerolls)"],
+              ["3. Stack", "Choose 3–6 balanced tools"],
+              ["4. Features", "Scope MVP within 24h"],
+              ["5. Building", "Survive 4 sprints & polls"],
+              ["6. Pitch", "Order 5 story slides"],
+              ["7. Judging", "Face 3 judges + Q&A"],
+              ["8. Results", "Get /50 score & grade"],
+            ].map(([stepTitle, stepDesc]) => (
+              <div
+                key={stepTitle}
+                className="rounded border border-zinc-800/90 bg-card px-2.5 py-2"
+              >
+                <div className="font-mono text-[11px] font-bold text-accent-amber">
+                  {stepTitle}
+                </div>
+                <div className="mt-0.5 text-[11px] text-zinc-300">{stepDesc}</div>
+              </div>
+            ))}
+          </div>
+        </section>
 
         <div className="grid grid-cols-1 gap-6 lg:grid-cols-12">
           {/* Left Column: Leader Profile + Add Member Form */}

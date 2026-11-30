@@ -14,9 +14,11 @@ import {
   ChevronRight,
   Clock,
   Eye,
+  HelpCircle,
   RotateCcw,
   Terminal,
 } from "lucide-react";
+import { HowToPlayModal } from "@/components/HowToPlayModal";
 
 const STEPPER_ITEMS: Array<{ phase: Phase; shortLabel: string }> = [
   { phase: "lobby", shortLabel: "Lobby" },
@@ -36,6 +38,7 @@ interface GameShellProps {
 export function GameShell({ renderPhase }: GameShellProps) {
   const [mounted, setMounted] = useState(false);
   const [confirmReset, setConfirmReset] = useState(false);
+  const [showGuide, setShowGuide] = useState(false);
   const resetTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const phase = useGameStore((s) => s.phase);
@@ -123,13 +126,23 @@ export function GameShell({ renderPhase }: GameShellProps) {
               </div>
             </div>
 
-            <div className="flex items-center gap-3">
+            <div className="flex flex-wrap items-center gap-2 sm:gap-3">
               <div className="flex items-center gap-2 rounded border border-card-border bg-card px-3 py-1.5 font-mono text-xs text-zinc-300">
                 <Clock className="h-3.5 w-3.5 text-zinc-400" />
                 <span>
                   DAY {day} · {clock}
                 </span>
               </div>
+
+              <button
+                type="button"
+                aria-label="Open how to play guide"
+                onClick={() => setShowGuide(true)}
+                className="flex items-center gap-1.5 rounded border border-card-border bg-card px-3 py-1.5 font-mono text-xs uppercase text-zinc-300 transition-colors hover:border-zinc-500 hover:text-white"
+              >
+                <HelpCircle className="h-3.5 w-3.5 text-accent-amber" />
+                <span>HOW TO PLAY</span>
+              </button>
 
               <button
                 type="button"
@@ -225,6 +238,8 @@ export function GameShell({ renderPhase }: GameShellProps) {
             </motion.div>
           </AnimatePresence>
         </main>
+
+        <HowToPlayModal open={showGuide} onClose={() => setShowGuide(false)} />
       </div>
     </MotionConfig>
   );

@@ -12,7 +12,7 @@ CodeSprint is a full-stack interactive hackathon strategy game built with **Next
 
 Game concept inspired by hackathon simulation games.
 
-> **Live Demo:** _Deploy ready for Vercel (`vercel --prod`) — update this link once deployed._
+> **Live Demo:** https://hackathon-rush-github.vercel.app
 
 ---
 
